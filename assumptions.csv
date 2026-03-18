@@ -1,0 +1,28 @@
+parameter,value,unit,description
+initial_investment,2500000,USD,Total upfront cost of da Vinci Xi system including installation
+project_life,10,years,Useful economic life of the system
+wacc,0.10,ratio,Weighted Average Cost of Capital (hurdle rate)
+tax_rate,0.25,ratio,Effective corporate tax rate
+salvage_value,150000,USD,Residual / scrap value at end of project life
+annual_service_contract,150000,USD,Annual maintenance and service contract with Intuitive Surgical
+annual_procedures_year1,250,count,Number of robotic procedures in Year 1
+procedure_volume_growth,0.08,ratio,Annual growth rate in procedure volume
+revenue_per_procedure,5500,USD,Average net reimbursement per robotic procedure
+revenue_growth_rate,0.03,ratio,Annual increase in reimbursement / pricing
+variable_cost_per_procedure,800,USD,Consumables and instrument costs per procedure (EndoWrist etc.)
+fixed_overhead,80000,USD,Annual fixed overhead allocated to robotic surgery program
+depreciation_years,7,years,MACRS-equivalent straight-line depreciation period
+marketing_cost_year1,50000,USD,Initial marketing and training program cost
+marketing_growth,-0.10,ratio,Annual change in marketing spend (negative = declining)
+staff_training_cost,30000,USD,One-time staff training cost (Year 1 only)
+simulation_iterations,10000,count,Number of Monte Carlo simulation iterations
+mc_procedure_volume_std,0.15,ratio,Std dev as fraction of mean for Monte Carlo (procedure volume)
+mc_revenue_per_procedure_std,0.10,ratio,Std dev as fraction of mean for Monte Carlo (revenue per procedure)
+mc_variable_cost_std,0.12,ratio,Std dev as fraction of mean for Monte Carlo (variable cost)
+mc_wacc_std,0.02,ratio,Std dev for WACC in Monte Carlo simulation
+scenario_best_volume_mult,1.30,ratio,Best case procedure volume multiplier
+scenario_worst_volume_mult,0.70,ratio,Worst case procedure volume multiplier
+scenario_best_revenue_mult,1.15,ratio,Best case revenue per procedure multiplier
+scenario_worst_revenue_mult,0.85,ratio,Worst case revenue per procedure multiplier
+scenario_best_cost_mult,0.90,ratio,Best case variable cost multiplier
+scenario_worst_cost_mult,1.20,ratio,Worst case variable cost multiplier
